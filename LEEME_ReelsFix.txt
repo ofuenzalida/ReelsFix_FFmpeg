@@ -1,0 +1,31 @@
+REELSFIX - VIDEOS DE GEMINI A FACEBOOK / INSTAGRAM / TIKTOK
+============================================================
+
+¿QUE HACE?
+Reconvierte un video a MP4 (H.264 + AAC) con 30 FPS constantes, color yuv420p y faststart.
+Es útil cuando un video se ve bien en la galería pero se muestra distorsionado en Facebook.
+No modifica el archivo original.
+
+REQUISITOS (Windows, macOS o Linux)
+1. Python 3.9 o superior, con Tkinter (normalmente viene con Python en Windows y macOS).
+2. FFmpeg instalado y disponible en PATH.
+   Alternativa en Windows: colocar ffmpeg.exe en la misma carpeta que ReelsFix_FFmpeg.py.
+   Para ver porcentaje también se recomienda ffprobe.exe al lado de ffmpeg.exe.
+
+USO
+1. Ejecuta: python ReelsFix_FFmpeg.py
+2. Pulsa "Examinar" y selecciona el video original.
+3. Escoge la ubicación de salida, que será un archivo diferente.
+4. Haz clic en "Convertir video".
+5. Reproduce el archivo convertido y súbelo como nuevo Reel.
+
+AJUSTES
+- Predeterminado: salida 1080x1920, con relleno negro si la proporción no es 9:16.
+- Opción: conservar resolución original (útil para videos ya verticales o de 720x1280).
+- Video: H.264 libx264 High, nivel automático, CRF 20, máximo 10 Mbps, yuv420p, 30 FPS.
+- Audio: AAC 192 kbps 48 kHz estéreo, si el original tiene audio.
+- No se recorta contenido. Si el original es HDR, esta herramienta NO hace tonemapping HDR a SDR.
+
+SI EL PROBLEMA PERSISTE
+Prueba el Reel desde otro teléfono/navegador y revisa si Facebook terminó de procesarlo.
+Un error del reproductor o del procesamiento de Facebook no siempre se corrige recodificando.
